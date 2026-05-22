@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #F2B759;
+  --primary-dark: #d4983a;
+  --secondary: #0A4A3C;
+  --secondary-light: #1a6b58;
+  --bg: #FAFAF8;
+  --surface: #FFFFFF;
+  --border: #E5E0D8;
+  --text-primary: #1A1A1A;
+  --text-secondary: #6B6660;
+  --text-on-primary: #1A1A1A;
+  --text-on-secondary: #FFFFFF;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+
+/* Custom global buttons and hover effects */
+button {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Card hover animation */
+.hover-card-lift {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.hover-card-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(10, 74, 60, 0.08);
+}
