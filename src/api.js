@@ -1,7 +1,9 @@
 import axios from 'axios';
 
+export const BACKEND_URL = 'https://phx8nix-lexflow-backend.hf.space';
+
 const api = axios.create({
-  baseURL: 'https://phx8nix-lexflow-backend.hf.space',
+  baseURL: BACKEND_URL,
 });
 
 api.interceptors.request.use((config) => {

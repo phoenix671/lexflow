@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { useParams } from 'react-router-dom';
 import { useAuth } from '../AuthContext';
-import api from '../api';
+import api, { BACKEND_URL } from '../api';
 import SimilarCases from '../components/case/SimilarCases';
 import TranslationBar from '../components/case/TranslationBar';
 
@@ -275,7 +275,7 @@ export default function CaseView() {
   const isDefendantLawyer = caseData.user_side === 'defendant' && isLawyer;
   const isClosed = caseData.status === 'closed';
 
-  const fileUrl = (path) => `http://localhost:8000/files/${path}`;
+  const fileUrl = (path) => `${BACKEND_URL}/files/${path}`;
   const getFileIcon = (path) => {
     if (!path) return '📁';
     const ext = path.split('.').pop().toLowerCase();
